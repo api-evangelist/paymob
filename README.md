@@ -75,7 +75,6 @@ Everything profiled for Paymob is published on APIs.io rather than in this repos
 ### APIs (10)
 
 - [Paymob Accounts API](https://apis.io/apis/paymob/paymob-accounts-api/) — The Accounts API from Paymob — 1 operation(s) for accounts.
-- [Paymob Authentication API](https://apis.io/apis/paymob/paymob-authentication-api/) — The Authentication API from Paymob — 3 operation(s) for authentication.
 - [Paymob Capture API](https://apis.io/apis/paymob/paymob-capture-api/) — The Capture API from Paymob — 3 operation(s) for capture.
 - [Paymob Disbursement API](https://apis.io/apis/paymob/paymob-disbursement-api/) — The Disbursement API from Paymob — 4 operation(s) for disbursement.
 - [Paymob Orders API](https://apis.io/apis/paymob/paymob-orders-api/) — The Orders API from Paymob — 1 operation(s) for orders.
@@ -83,7 +82,8 @@ Everything profiled for Paymob is published on APIs.io rather than in this repos
 - [Paymob Payment Links API](https://apis.io/apis/paymob/paymob-payment-links-api/) — The Payment Links API from Paymob — 2 operation(s) for payment links.
 - [Paymob Payments API](https://apis.io/apis/paymob/paymob-payments-api/) — The Payments API from Paymob — 1 operation(s) for payments.
 - [Paymob Transactions API](https://apis.io/apis/paymob/paymob-transactions-api/) — The Transactions API from Paymob — 2 operation(s) for transactions.
-- [Paymob Top Up API](https://apis.io/apis/paymob/paymob-top-up-api/) — The Top Up API from Paymob — 2 operation(s) for top up.
+- [Paymob Authentication API](https://apis.io/apis/paymob/paymob-authentication-api/) — The Authentication API from Paymob, for authentication.
+- [Paymob Top Up API](https://apis.io/apis/paymob/paymob-top-up-api/) — The Top Up API from Paymob, for top up.
 
 ### Published properties
 
@@ -160,6 +160,21 @@ Postman and Open Collection request collections.
 - [Paymob Accept Legacy (v2) Accounts Checkout API](https://apis.io/collections/paymob/postman-paymob-checkout-api/)
 - …and 13 more published on APIs.io
 
+#### Overlays (10)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Paymob Accounts Api Phrasing Overlay](https://apis.io/overlays/paymob/paymob-accounts-api-phrasing-overlay/)
+- [Paymob Authentication Api Phrasing Overlay](https://apis.io/overlays/paymob/paymob-authentication-api-phrasing-overlay/)
+- [Paymob Capture Api Phrasing Overlay](https://apis.io/overlays/paymob/paymob-capture-api-phrasing-overlay/)
+- [Paymob Disbursement Api Phrasing Overlay](https://apis.io/overlays/paymob/paymob-disbursement-api-phrasing-overlay/)
+- [Paymob Orders Api Phrasing Overlay](https://apis.io/overlays/paymob/paymob-orders-api-phrasing-overlay/)
+- [Paymob Payment Keys Api Phrasing Overlay](https://apis.io/overlays/paymob/paymob-payment-keys-api-phrasing-overlay/)
+- [Paymob Payment Links Api Phrasing Overlay](https://apis.io/overlays/paymob/paymob-payment-links-api-phrasing-overlay/)
+- [Paymob Payments Api Phrasing Overlay](https://apis.io/overlays/paymob/paymob-payments-api-phrasing-overlay/)
+- [Paymob Top Up Api Phrasing Overlay](https://apis.io/overlays/paymob/paymob-top-up-api-phrasing-overlay/)
+- [Paymob Transactions Api Phrasing Overlay](https://apis.io/overlays/paymob/paymob-transactions-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -174,11 +189,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Paymob Authentication](https://apis.io/security/paymob/paymob-authentication/)
 - [Paymob Domain Security](https://apis.io/security/paymob/paymob-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Paymob Plans Pricing](https://apis.io/plans/paymob/paymob-plans-pricing/)
+- [Paymob Price Estimates](https://apis.io/plans/paymob/paymob-price-estimates/)
 
 #### Rate limits (1)
 
@@ -201,6 +217,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://developers.paymob.com/paymob-docs/getting-started/overview)
 - [API reference](https://docs.paymob.com)
 - [Pricing](https://www.paymob.com/en/pricing)
+- [Support](https://www.paymob.com/support/faqs)
 - [Blog](https://www.paymob.com/en/blog)
 - [Terms of service](https://paymob.com/en/terms-conditions)
 - [Privacy policy](https://paymob.com/en/privacy-policy)
@@ -208,18 +225,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 51.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 52.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 60.0 |
-| Contract quality | 58.2 |
+| Contract quality | 63.3 |
 | Contract governance | 13.6 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 77.4 |
-| Access clarity | 60.5 |
+| Access clarity | 63.8 |
 
-**Agent readiness 46.8** — agent-ready (gated down from agent-native)
+**Agent readiness 45.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -244,8 +261,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.3** — Payments
+**Regulatory alignment 17.0** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/paymob/](https://apis.io/providers/paymob/).
 
