@@ -101,12 +101,14 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Paymob Agentic Access](https://apis.io/agentic-access/paymob/paymob-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (5)
 
 The data models the API reads and writes.
 
 - [Paymob Disbursement](https://apis.io/schemas/paymob/paymob-disbursement/)
 - [Paymob Intention](https://apis.io/schemas/paymob/paymob-intention/)
+- [Token](https://apis.io/schemas/paymob/paymob-token/)
+- [TopupResponse](https://apis.io/schemas/paymob/paymob-topup-response/)
 - [Paymob Transaction](https://apis.io/schemas/paymob/paymob-transaction/)
 
 #### JSON-LD (1)
